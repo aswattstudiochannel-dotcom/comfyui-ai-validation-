@@ -1,0 +1,79 @@
+{
+  "ultra_fast": {
+    "accuracy": 91.0,
+    "use_128d": true,
+    "use_512d": false,
+    "enable_landmarks": false,
+    "enable_features": false,
+    "enable_artifacts": false,
+    "det_size": [
+      320,
+      320
+    ],
+    "min_threshold": 88.0,
+    "description": "⚡ Ultra Rapide - Pour batch processing massif",
+    "speed": "0.3 sec/image",
+    "use_case": "Tests rapides, prototypage",
+    "mode": "ultra_fast",
+    "accuracy_target": 91.0,
+    "estimated_time": 0.3
+  },
+  "balanced": {
+    "accuracy": 95.0,
+    "use_128d": false,
+    "use_512d": true,
+    "enable_landmarks": false,
+    "enable_features": true,
+    "enable_artifacts": false,
+    "det_size": [
+      512,
+      512
+    ],
+    "min_threshold": 93.0,
+    "description": "⚖️ Équilibré - Bon compromis vitesse/précision",
+    "speed": "1.0 sec/image",
+    "use_case": "Usage général, validation quotidienne",
+    "mode": "balanced",
+    "accuracy_target": 95.0,
+    "estimated_time": 1.0
+  },
+  "high_precision": {
+    "accuracy": 98.0,
+    "use_128d": false,
+    "use_512d": true,
+    "enable_landmarks": true,
+    "enable_features": true,
+    "enable_artifacts": true,
+    "det_size": [
+      640,
+      640
+    ],
+    "min_threshold": 96.5,
+    "description": "🎯 Haute Précision - Pour validation stricte",
+    "speed": "2.5 sec/image",
+    "use_case": "Production, validation finale",
+    "mode": "high_precision",
+    "accuracy_target": 98.0,
+    "estimated_time": 2.5
+  },
+  "maximum": {
+    "accuracy": 99.5,
+    "use_128d": false,
+    "use_512d": true,
+    "enable_landmarks": true,
+    "enable_features": true,
+    "enable_artifacts": true,
+    "enable_multiscale": true,
+    "det_size": [
+      640,
+      640
+    ],
+    "min_threshold": 98.0,
+    "description": "🏆 Maximum - Précision absolue",
+    "speed": "5.0 sec/image",
+    "use_case": "Applications critiques, légal, sécurité",
+    "mode": "maximum",
+    "accuracy_target": 99.5,
+    "estimated_time": 5.0
+  }
+}
